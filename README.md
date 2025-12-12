@@ -92,3 +92,10 @@ These additions will make CircuitVerse a richer and more powerful platform—esp
 ---
 
 _This submission is part of my application for the Open Hardware Component Library project under GSoC. Everything here represents my initial research and development effort to show that these ideas are both technically feasible and educationally valuable._
+
+## Development log
+
+### 2025-12-12
+- Document the circuit builder so the ordering holds across runs.
+- Simplify the component palette so a failure names the thing that actually failed.
+- Extract the netlist export so the same input no longer produces two different results.
