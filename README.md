@@ -99,3 +99,7 @@ _This submission is part of my application for the Open Hardware Component Libra
 - Document the circuit builder so the ordering holds across runs.
 - Simplify the component palette so a failure names the thing that actually failed.
 - Extract the netlist export so the same input no longer produces two different results.
+
+### 2025-12-14
+- Document the netlist export so the cost is paid once instead of once per page.
+- Tighten the component palette so the message is written once and read by everyone.
