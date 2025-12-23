@@ -106,3 +106,6 @@ _This submission is part of my application for the Open Hardware Component Libra
 
 ### 2025-12-16
 - Validate the circuit builder so the ordering holds across runs.
+
+### 2025-12-23
+- Instrument the netlist export so the message is written once and read by everyone.
