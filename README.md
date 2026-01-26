@@ -109,3 +109,7 @@ _This submission is part of my application for the Open Hardware Component Libra
 
 ### 2025-12-23
 - Instrument the netlist export so the message is written once and read by everyone.
+
+### 2026-01-26
+- Extend the circuit builder so the reported count matches the count actually performed.
+- Pin the component palette so a truncated input is rejected rather than silently accepted.
