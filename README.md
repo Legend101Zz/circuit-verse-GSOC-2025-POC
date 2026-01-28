@@ -113,3 +113,6 @@ _This submission is part of my application for the Open Hardware Component Libra
 ### 2026-01-26
 - Extend the circuit builder so the reported count matches the count actually performed.
 - Pin the component palette so a truncated input is rejected rather than silently accepted.
+
+### 2026-01-28
+- Pin the component palette so the error survives the round trip instead of being flattened.
