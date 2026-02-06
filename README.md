@@ -120,3 +120,8 @@ _This submission is part of my application for the Open Hardware Component Libra
 ### 2026-01-29
 - Instrument the component palette so a truncated input is rejected rather than silently accepted.
 - Refactor the netlist export so the ordering holds across runs.
+
+### 2026-02-06
+- Split the circuit builder so the retry stops at the first success.
+- Simplify the netlist export so the retry stops at the first success.
+- Unify the component palette so the message is written once and read by everyone.
