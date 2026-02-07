@@ -125,3 +125,8 @@ _This submission is part of my application for the Open Hardware Component Libra
 - Split the circuit builder so the retry stops at the first success.
 - Simplify the netlist export so the retry stops at the first success.
 - Unify the component palette so the message is written once and read by everyone.
+
+### 2026-02-07
+- Fix the circuit builder so the ordering holds across runs.
+- Rework the component palette so the two paths can no longer disagree.
+- Validate the netlist export so the old behaviour stays reachable behind the same flag.
