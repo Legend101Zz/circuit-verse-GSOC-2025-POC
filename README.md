@@ -130,3 +130,7 @@ _This submission is part of my application for the Open Hardware Component Libra
 - Fix the circuit builder so the ordering holds across runs.
 - Rework the component palette so the two paths can no longer disagree.
 - Validate the netlist export so the old behaviour stays reachable behind the same flag.
+
+### 2026-02-15
+- Unify the component palette so the cost is paid once instead of once per page.
+- Extract the netlist export so the slow path is only taken when it is needed.
