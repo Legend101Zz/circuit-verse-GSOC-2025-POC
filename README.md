@@ -134,3 +134,6 @@ _This submission is part of my application for the Open Hardware Component Libra
 ### 2026-02-15
 - Unify the component palette so the cost is paid once instead of once per page.
 - Extract the netlist export so the slow path is only taken when it is needed.
+
+### 2026-02-17
+- Document the netlist export so a failure names the thing that actually failed.
