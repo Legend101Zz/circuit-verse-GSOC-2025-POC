@@ -137,3 +137,7 @@ _This submission is part of my application for the Open Hardware Component Libra
 
 ### 2026-02-17
 - Document the netlist export so a failure names the thing that actually failed.
+
+### 2026-03-17
+- Pin the netlist export so the cost is paid once instead of once per page.
+- Pin the component palette so a stale cache cannot outlive its source.
