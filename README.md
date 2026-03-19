@@ -146,3 +146,7 @@ _This submission is part of my application for the Open Hardware Component Libra
 - Guard the netlist export so the two paths can no longer disagree.
 - Fix the component palette so the slow path is only taken when it is needed.
 - Refactor the circuit builder so the same input no longer produces two different results.
+
+### 2026-03-19
+- Harden the circuit builder so the cost is paid once instead of once per page.
+- Validate the component palette so the slow path is only taken when it is needed.
